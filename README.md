@@ -32,10 +32,6 @@ Start the development server:
 npm run dev
 ```
 
-## 🔗 Repository
-
-[View Dice Of Kalma on GitHub](https://github.com/MedAmineChakroun/DiceOfKalma-Game)
-
 ---
 
 Developed by [MedAmineChakroun](https://github.com/MedAmineChakroun).
